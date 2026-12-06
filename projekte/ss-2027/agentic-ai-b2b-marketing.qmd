@@ -1,5 +1,5 @@
 ---
-title: "Agentic AI im B2B-Marketing"
+title: "Agentic AI in B2B Marketing"
 ---
 
 ## Eckdaten
@@ -11,6 +11,7 @@ title: "Agentic AI im B2B-Marketing"
 | **SWS** | 4 |
 | **ECTS** | 12 |
 | **Kategorie** | Informationstechnologie |
+| **Prüfungsform** | Kombinierte Modulprüfung (KMP) |
 | **Sprache** | Deutsch |
 | **Projektpartner** | [SiMa.ai](https://sima.ai/) |
 | **Termine** | werden noch bekannt gegeben |
@@ -19,43 +20,58 @@ title: "Agentic AI im B2B-Marketing"
 
 ## Worum es geht
 
-Sie entwickeln mit dem Projektpartner SiMa.ai [KI-Agenten](../../glossar.qmd#agentic-ai){.glossar} und automatisierte Workflows für das B2B-Marketing. Typische Aufgaben sind die Recherche und Qualifizierung von [Leads](../../glossar.qmd#lead){.glossar}, Content-Erstellung in der Tonalität des Unternehmens und automatisierte Follow-ups.
+Ziel des Projekts ist es, Potenziale von [Agentic AI](../../glossar.qmd#agentic-ai){.glossar} für das B2B-Marketing aufzuzeigen und praxisnah nutzbar zu machen.
 
-Die Teams analysieren einen konkreten Prozess, entwerfen den Ablauf mit Agenten neu und setzen ihn um. Am Ende stehen lauffähige Agenten und Workflows, eine Anleitung für den Betrieb beim Partner und eine Evaluation mit KPIs.
+Dazu werden aktuelle Best-Practice-Ansätze analysiert und funktionsfähige [Prototypen](../../glossar.qmd#prototyp){.glossar} entwickelt, die Aufgaben wie [Leadgenerierung](../../glossar.qmd#lead){.glossar}, Content-Erstellung, [Lead Nurturing](../../glossar.qmd#lead-nurturing){.glossar}, Follow-up und [Performance-Tracking](../../glossar.qmd#performance-tracking){.glossar} agentenbasiert unterstützen oder automatisieren.
+
+Der Fokus liegt auf der Einbindung agentenbasierter KI in bestehende Marketing-, Vertriebs- und [CRM](../../glossar.qmd#crm){.glossar}-Prozesse sowie auf der Evaluation ihrer Wirkung auf Effizienz, Personalisierungsgrad und Ergebnisqualität.
+
+Das Projekt verbindet fachliche Marketingentscheidungen mit der Einrichtung von KI-Workflows: Probleme eingrenzen, Hypothesen begründen, Anweisungen und Wissensquellen aufbereiten, Abläufe in n8n bauen und ihre Ergebnisse prüfen. Programmierung ist keine Voraussetzung.
+
+![](../ws-2026/images/growth-marketing-loop.webp){.infografik fig-alt="Infografik: KI-Agenten, integriert in Marketing-, Vertriebs- und CRM-Prozesse, unterstützen einen Kreislauf aus Leadgenerierung, Content-Erstellung, Lead Nurturing, Follow-up, Terminvereinbarung und Performance-Tracking."}
 
 ## Der Projektpartner: SiMa.ai
 
-[SiMa.ai](https://sima.ai/) entwickelt Chips und Software für KI direkt in Geräten (Edge AI) und hat einen Standort in Stuttgart.
+[SiMa.ai](https://sima.ai/) entwickelt Chips und Software, mit denen KI direkt in Geräten läuft (Edge AI), und hat einen Standort in Stuttgart. Das Marketing richtet sich an Geschäftskunden, also an einen erklärungsbedürftigen B2B-Markt mit langen Entscheidungswegen.
+
+## Berufliche Relevanz
+
+Marketing und Vertrieb gehören zu den Bereichen, in denen KI-Automatisierung am schnellsten Einzug hält. Gefragt sind Leute, die beides verstehen: die Fachseite (Leads, [Funnel](../../glossar.qmd#funnel){.glossar}, CRM) und die Fähigkeit, KI dafür richtig einzurichten. Nach dem Projekt haben Sie genau diese Kombination an einem realen Fall geübt und ein konkretes Referenzprojekt für Bewerbungen, egal ob Richtung Marketing, Produktmanagement oder Beratung.
 
 ## Ablauf im Semester
 
-- Einführung in Agentic AI, B2B-Marketing und n8n zu Beginn des Semesters
-- Vorstellung der Aufgabenstellung durch SiMa.ai
-- Wöchentliche Coachingtermine mit Reviews und betreuten Arbeitsphasen
-- Zwischenpräsentation
-- Abschlusspräsentation mit Live-Demo beim Projektpartner
+- **Einführung zu Beginn des Semesters:** Teambildung, Grundlagen B2B-Marketing und Agentic AI, ein erster n8n-Workflow ab dem ersten Tag. SiMa.ai stellt den Praxisfall vor.
+- **Wöchentlicher Coachingtermin während der Vorlesungszeit:** Reviews, Rückfragen und betreute Arbeitsphasen. Eigenständige Projektarbeit kommt hinzu.
+- **Zwischenpräsentation** zum Stand der Agenten, Workflows und des Messdesigns.
+- **Abschlusspräsentation** mit Live-Demo beim Projektpartner.
 
-Die genauen Termine und die Prüfungsleistung werden zum Projektstart bekannt gegeben.
+Die genauen Termine werden noch bekannt gegeben.
+
+## Prüfungsleistung
+
+Die Modulprüfung ist eine kombinierte Modulprüfung (KMP). Bewertet werden die konfigurierten Agenten und Workflows, ein Playbook für den Partner, die Evaluation sowie die Zwischen- und Abschlusspräsentation. Die Details mit Gewichten und Bewertungskriterien werden zum Projektstart veröffentlicht.
 
 ## KI-Werkzeuge
 
-- **Claude und Gemini:** Agenten mit Anweisungen, Skills und Wissensquellen einrichten
-- **[n8n](../../technologien/n8n.qmd):** Workflows visuell bauen und mit Marketing- und CRM-Werkzeugen verbinden
+- **Claude und Gemini:** Agenten mit Anweisungen, Skills und Wissensquellen einrichten.
+- **[n8n](../../technologien/n8n.qmd):** zentrales Werkzeug für visuelle Workflows, ab dem ersten Tag praktisch eingesetzt.
+- **Marketing-Stack:** Anbindung an CRM- und Marketing-Werkzeuge in Testumgebungen.
 
-Eigene Programmierung ist nicht erforderlich.
+Eigene Programmierung und private Bezahlabos sind nicht erforderlich. Die Teams untersuchen, wann feste Regeln, einzelne KI-Aufrufe oder begrenzte agentische Entscheidungen sinnvoll sind.
 
 ## Voraussetzungen
 
-- Interesse an Marketing, Vertrieb und KI-Automatisierung
+- Interesse an Marketing, Vertrieb und datengetriebenen Prozessen
+- Affinität für neue Technologien; Programmierkenntnisse sind nicht erforderlich
 - Bereitschaft zur Teamarbeit und zur Abstimmung mit einem Unternehmenspartner
-- Programmierkenntnisse sind nicht erforderlich
 
 ## Was Sie lernen
 
-- Marketing- und Vertriebsprozesse analysieren und KI-Einsatzpotenziale bewerten
-- KI-Agenten mit klaren Anweisungen, Wissensquellen und Prüfkriterien einrichten
-- Workflows mit n8n automatisieren
-- Wirkung mit KPIs messen und Ergebnisse vor einem Unternehmenspartner präsentieren
+- B2B-Marketing-Prozesse (Leads, Funnel, Conversion) verstehen und KI-Einsatzpotenziale bewerten
+- KI-Aufgaben mit klaren Anweisungen, Wissensgrundlagen und Prüfkriterien beschreiben und in ausführbare Workflows übertragen
+- Marketing-Workflows mit n8n automatisieren
+- Ergebnisqualität prüfen und ein Messdesign für reale Marketingwirkung entwickeln
+- Ergebnisse strukturiert aufbereiten und vor einem Unternehmenspartner präsentieren
 
 ## Bewerbung und Kontakt
 

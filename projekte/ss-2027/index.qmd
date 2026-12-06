@@ -9,7 +9,7 @@ Im Sommersemester 2027 gibt es ein Projekt zum Themenfeld Agentic AI mit einem U
 <div class="card-grid">
   <div class="projekt-card">
     <div class="index-line"><span class="marker">Projekt 01</span> · Fachspezifisch intensiv (IT) · 4 SWS</div>
-    <h3><a href="agentic-ai-b2b-marketing.html">Agentic AI im B2B-Marketing</a></h3>
+    <h3><a href="agentic-ai-b2b-marketing.html">Agentic AI in B2B Marketing</a></h3>
     <div class="partner">mit SiMa.ai</div>
     <div class="termin">Termine werden noch bekannt gegeben</div>
     <p class="desc">KI-Agenten und automatisierte Workflows für Lead-Recherche, Content-Erstellung und Follow-ups, eingebunden in die Marketing- und Vertriebsprozesse des Partners.</p>

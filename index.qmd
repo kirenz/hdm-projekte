@@ -14,7 +14,7 @@ toc: false
 <div class="card-grid">
   <div class="projekt-card">
     <div class="index-line"><span class="marker">SS 27</span> · Fachspezifisch intensiv (IT) · 4 SWS</div>
-    <h3><a href="projekte/ss-2027/agentic-ai-b2b-marketing.html">Agentic AI im B2B-Marketing</a></h3>
+    <h3><a href="projekte/ss-2027/agentic-ai-b2b-marketing.html">Agentic AI in B2B Marketing</a></h3>
     <div class="partner">mit SiMa.ai</div>
     <p class="desc">KI-Agenten und automatisierte Workflows für Lead-Recherche, Content-Erstellung und Follow-ups im B2B-Marketing.</p>
     <div class="chips"><span class="chip">Agentic AI</span><span class="chip">B2B-Marketing</span><span class="chip">n8n</span></div>
