@@ -1,75 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kirenz.github.io/hdm-projekte/technologien/langchain.html</loc>
-    <lastmod>2026-09-20T19:55:16.029Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/technologien/llm-apis.html</loc>
-    <lastmod>2026-09-20T19:55:16.029Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/technologien/index.html</loc>
-    <lastmod>2026-09-20T19:55:16.029Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/agentic-ai-arbeitsprozesse.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/agentic-ai-growth-marketing.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/agentic-ai-business-applications.html</loc>
-    <lastmod>2026-09-20T19:55:16.027Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/data-platform-mlops.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/data-science-mlops.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/index.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/index.html</loc>
-    <lastmod>2026-09-20T19:55:16.027Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/llm-unternehmensanwendungen.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/fleet-analytics-dashboard.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/agentic-ai-customer-lifecycle.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/ki-hochschulverwaltung.html</loc>
+    <lastmod>2026-12-06T21:39:11.070Z</lastmod>
   </url>
   <url>
     <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/index.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
+    <lastmod>2026-12-06T21:39:11.070Z</lastmod>
   </url>
   <url>
-    <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/ki-hochschulverwaltung.html</loc>
-    <lastmod>2026-09-20T19:55:16.028Z</lastmod>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/agentic-ai-customer-lifecycle.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/fleet-analytics-dashboard.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/data-platform-mlops.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/agentic-ai-business-applications.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/ss-2027/index.html</loc>
+    <lastmod>2026-12-06T21:39:11.070Z</lastmod>
   </url>
   <url>
     <loc>https://kirenz.github.io/hdm-projekte/glossar.html</loc>
-    <lastmod>2026-09-20T19:55:16.027Z</lastmod>
+    <lastmod>2026-12-06T21:39:11.068Z</lastmod>
   </url>
   <url>
-    <loc>https://kirenz.github.io/hdm-projekte/technologien/python.html</loc>
-    <lastmod>2026-09-20T19:55:16.029Z</lastmod>
+    <loc>https://kirenz.github.io/hdm-projekte/technologien/index.html</loc>
+    <lastmod>2026-12-06T21:39:11.071Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/technologien/langchain.html</loc>
+    <lastmod>2026-12-06T21:39:11.071Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/technologien/llm-apis.html</loc>
+    <lastmod>2026-12-06T21:39:11.071Z</lastmod>
   </url>
   <url>
     <loc>https://kirenz.github.io/hdm-projekte/technologien/n8n.html</loc>
-    <lastmod>2026-09-20T19:55:16.029Z</lastmod>
+    <lastmod>2026-12-06T21:39:11.071Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/technologien/python.html</loc>
+    <lastmod>2026-12-06T21:39:11.071Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/index.html</loc>
+    <lastmod>2026-12-06T21:39:11.068Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/ss-2027/agentic-ai-b2b-marketing.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/data-science-mlops.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/index.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/archiv/llm-unternehmensanwendungen.html</loc>
+    <lastmod>2026-12-06T21:39:11.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/agentic-ai-arbeitsprozesse.html</loc>
+    <lastmod>2026-12-06T21:39:11.070Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kirenz.github.io/hdm-projekte/projekte/ws-2026/agentic-ai-growth-marketing.html</loc>
+    <lastmod>2026-12-06T21:39:11.070Z</lastmod>
   </url>
 </urlset>
