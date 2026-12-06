@@ -1,0 +1,62 @@
+---
+title: "Agentic AI im B2B-Marketing"
+---
+
+## Eckdaten
+
+::: {.eckdaten}
+| | |
+|---|---|
+| **Art** | Fachspezifisches Projekt intensiv |
+| **SWS** | 4 |
+| **ECTS** | 12 |
+| **Kategorie** | Informationstechnologie |
+| **Sprache** | Deutsch |
+| **Projektpartner** | [SiMa.ai](https://sima.ai/) |
+| **Termine** | werden noch bekannt gegeben |
+| **Betreuung** | [Prof. Dr. Jan Kirenz](https://hdm-stuttgart.de/person/kirenz/) |
+:::
+
+## Worum es geht
+
+Sie entwickeln mit dem Projektpartner SiMa.ai [KI-Agenten](../../glossar.qmd#agentic-ai){.glossar} und automatisierte Workflows für das B2B-Marketing. Typische Aufgaben sind die Recherche und Qualifizierung von [Leads](../../glossar.qmd#lead){.glossar}, Content-Erstellung in der Tonalität des Unternehmens und automatisierte Follow-ups.
+
+Die Teams analysieren einen konkreten Prozess, entwerfen den Ablauf mit Agenten neu und setzen ihn um. Am Ende stehen lauffähige Agenten und Workflows, eine Anleitung für den Betrieb beim Partner und eine Evaluation mit KPIs.
+
+## Der Projektpartner: SiMa.ai
+
+[SiMa.ai](https://sima.ai/) entwickelt Chips und Software für KI direkt in Geräten (Edge AI) und hat einen Standort in Stuttgart.
+
+## Ablauf im Semester
+
+- Einführung in Agentic AI, B2B-Marketing und n8n zu Beginn des Semesters
+- Vorstellung der Aufgabenstellung durch SiMa.ai
+- Wöchentliche Coachingtermine mit Reviews und betreuten Arbeitsphasen
+- Zwischenpräsentation
+- Abschlusspräsentation mit Live-Demo beim Projektpartner
+
+Die genauen Termine und die Prüfungsleistung werden zum Projektstart bekannt gegeben.
+
+## KI-Werkzeuge
+
+- **Claude und Gemini:** Agenten mit Anweisungen, Skills und Wissensquellen einrichten
+- **[n8n](../../technologien/n8n.qmd):** Workflows visuell bauen und mit Marketing- und CRM-Werkzeugen verbinden
+
+Eigene Programmierung ist nicht erforderlich.
+
+## Voraussetzungen
+
+- Interesse an Marketing, Vertrieb und KI-Automatisierung
+- Bereitschaft zur Teamarbeit und zur Abstimmung mit einem Unternehmenspartner
+- Programmierkenntnisse sind nicht erforderlich
+
+## Was Sie lernen
+
+- Marketing- und Vertriebsprozesse analysieren und KI-Einsatzpotenziale bewerten
+- KI-Agenten mit klaren Anweisungen, Wissensquellen und Prüfkriterien einrichten
+- Workflows mit n8n automatisieren
+- Wirkung mit KPIs messen und Ergebnisse vor einem Unternehmenspartner präsentieren
+
+## Bewerbung und Kontakt
+
+Die Vorstellung der Projekte und die Platzvergabe laufen über die Fakultät. Bei Fragen vorab: [kirenz@hdm-stuttgart.de](mailto:kirenz@hdm-stuttgart.de)
